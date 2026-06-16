@@ -1,0 +1,147 @@
+.container { 
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(15px); 
+  -webkit-backdrop-filter: blur(15px); 
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25); 
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px; 
+  padding: 20px; 
+  width: min(420px, 92vw); 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  transition: all 0.3s ease-in-out;
+}
+
+.searchContainer { 
+  width: 100%; 
+  display: flex; 
+  gap: 10px; 
+  justify-content: center; 
+  align-items: center; 
+  padding-bottom: 10px;
+}
+
+.searchBar { 
+  flex-grow: 1; 
+  padding: 0 15px; 
+  height: 44px; 
+  background-color: rgba(255, 255, 255, 0.9); 
+  color: #1a1a1a; 
+  border: none; 
+  outline: 0; 
+  border-radius: 8px; 
+  font-size: 1rem;
+}
+
+.searchBtn { 
+  width: 44px; 
+  height: 44px; 
+  border-radius: 8px; 
+  border: none; 
+  outline: 0; 
+  font-size: 1.2rem; 
+  background-color: #ffffff;
+  color: #231d9c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.searchBtn:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.imageWContainer { 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  margin: 20px 0; 
+}
+
+.imageWeather { 
+  width: 180px; 
+  height: 180px;
+  object-fit: contain;
+  filter: drop-shadow(0px 8px 12px rgba(0, 0, 0, 0.15));
+}
+
+.temperature { 
+  color: white; 
+  font-size: 4.5rem; 
+  font-weight: 700; 
+  line-height: 1;
+}
+
+.feelslikeTemp { 
+  color: rgba(255, 255, 255, 0.85); 
+  font-size: 1rem; 
+  margin-top: 5px;
+}
+
+.city { 
+  color: white; 
+  font-size: 2rem; 
+  font-weight: 600; 
+  margin-top: 15px;
+  text-align: center;
+}
+
+.description { 
+  color: #e0f2fe; 
+  font-size: 1.15rem; 
+  font-weight: 500; 
+  margin: 5px 0 15px 0; 
+}
+
+.datetime { 
+  color: rgba(255, 255, 255, 0.75); 
+  font-size: 0.9rem; 
+}
+
+.infoContainer { 
+  display: flex; 
+  justify-content: space-between; 
+  width: 100%; 
+  margin-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 10px;
+}
+
+/* Formatted grid columns for clean alignment */
+.infoContainer > div {
+  display: flex;
+  flex-direction: column;
+  width: 48%;
+}
+
+.humidity, .windspeed, .pressure, .visibility { 
+  color: white; 
+  display: flex; 
+  align-items: center;
+  gap: 12px; 
+  margin: 12px 0;
+}
+
+.humidity p, .windspeed p, .pressure p, .visibility p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.2;
+}
+
+.humidity p.bold, .windspeed p.bold, .pressure p.bold, .visibility p.bold {
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.weatherStatIcon { 
+  font-size: 2rem; 
+  color: #e0f2fe;
+  flex-shrink: 0;
+}
+
+.bold { 
+  font-weight: 600;
+}

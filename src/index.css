@@ -1,0 +1,24 @@
+* { 
+  margin: 0px; 
+  padding: 0px; 
+  box-sizing: border-box; 
+} 
+
+body { 
+  background: linear-gradient(to bottom, #51acd1, #231d9c); 
+  background-attachment: fixed;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+  min-height: 100vh; 
+  width: 100vw; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+#root { 
+  width: 100%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  padding: 20px;
+}
