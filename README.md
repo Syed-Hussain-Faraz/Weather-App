@@ -241,4 +241,5 @@ Potential future enhancements include:
 ## Author
 
 Built by Syed Hussain Faraz
+
 GitHub: @Syed-Hussain-Faraz
